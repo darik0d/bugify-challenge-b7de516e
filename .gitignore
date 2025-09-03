@@ -1,0 +1,7 @@
+# Bugify Challenge - Git Ignore
+# Ignore common development files
+*.pyc
+__pycache__/
+*.log
+.env
+.DS_Store
